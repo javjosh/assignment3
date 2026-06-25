@@ -1,0 +1,4 @@
+image: jtr3264-assignment3:latest
+replicas: 1
+greeting: "Hello from Josh"
+nodePort: 32765
